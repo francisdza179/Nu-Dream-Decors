@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description:
     "Premium car accessories, interior upgrades, lighting enhancements, audio systems, sun films, and modification services in Chennai.",
 
-  metadataBase: new URL("https://nudreamdecors.com"),
+  metadataBase: new URL("https://nu-dream-decors.vercel.app"),
 
   robots: {
     index: true,
