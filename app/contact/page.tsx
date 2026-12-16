@@ -11,11 +11,19 @@ export const metadata: Metadata = {
   title: "Contact Us",
   description:
     "Visit Nu Dream Decors at 7/929, Radial Nagar, TVS Colony, Anna Nagar West Extension, Chennai 600101. Call 09840203504 to book a consultation for premium car accessories and installation.",
+  alternates: {
+    canonical: "/contact",
+  },
   openGraph: {
     title: "Contact Nu Dream Decors",
     description:
       "Get in touch for car accessories, LED lighting, audio, seat covers, and styling in Chennai.",
-    images: ["/og-image.jpg"],
+    images: [
+      {
+        url: "/og-image.jpg",
+        alt: "Nu Dream Decors car accessories studio in Chennai",
+      },
+    ],
   },
 };
 

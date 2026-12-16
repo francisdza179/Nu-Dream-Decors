@@ -14,11 +14,19 @@ export const metadata: Metadata = {
   title: "Services",
   description:
     "Explore Nu Dream Decors services: LED lighting, audio systems, seat covers, sun films, interior styling, and exterior upgrades in Chennai.",
+  alternates: {
+    canonical: "/services",
+  },
   openGraph: {
     title: "Car Accessories & Enhancement Services",
     description:
       "LED lighting, audio systems, seat covers, sun films, interior and exterior styling — professionally installed in Chennai.",
-    images: ["/og-image.jpg"],
+    images: [
+      {
+        url: "/og-image.jpg",
+        alt: "Nu Dream Decors car accessories studio in Chennai",
+      },
+    ],
   },
 };
 

@@ -5,17 +5,55 @@ import { FloatingWhatsapp } from "@/components/blocks/floating-whatsapp";
 
 export const metadata: Metadata = {
   title: {
-    default: "Nu Dream Decors",
+    default: "Nu Dream Decors | Premium Car Accessories & Upgrades in Chennai",
     template: "%s | Nu Dream Decors",
   },
   description:
     "Premium car accessories, interior upgrades, lighting enhancements, audio systems, sun films, and modification services in Chennai.",
+
   metadataBase: new URL("https://nudreamdecors.com"),
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+
   openGraph: {
     type: "website",
     locale: "en_IN",
+    url: "/",
     siteName: "Nu Dream Decors",
-    images: ["/og-image.jpg"],
+    title: "Nu Dream Decors | Premium Car Accessories & Upgrades in Chennai",
+    description:
+      "Premium car accessories, interior upgrades, lighting enhancements, audio systems, sun films, and modification services in Chennai.",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Nu Dream Decors car accessories studio in Chennai",
+        type: "image/jpeg",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Nu Dream Decors | Premium Car Accessories & Upgrades in Chennai",
+    description:
+      "Premium car accessories, interior upgrades, lighting enhancements, audio systems, sun films, and modification services in Chennai.",
+    images: [
+      {
+        url: "/og-image.jpg",
+        alt: "Nu Dream Decors car accessories studio in Chennai",
+      },
+    ],
   },
 };
 

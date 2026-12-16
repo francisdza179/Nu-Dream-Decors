@@ -15,11 +15,19 @@ export const metadata: Metadata = {
   title: "About Us",
   description:
     "Learn about Nu Dream Decors — Chennai's trusted car accessories studio offering genuine products, expert workmanship, and warranty-backed installations.",
+  alternates: {
+    canonical: "/about",
+  },
   openGraph: {
     title: "About Nu Dream Decors",
     description:
       "Trusted car enhancement studio in Chennai. Genuine products, expert installation, warranty backed.",
-    images: ["/og-image.jpg"],
+    images: [
+      {
+        url: "/og-image.jpg",
+        alt: "Nu Dream Decors car accessories studio in Chennai",
+      },
+    ],
   },
 };
 

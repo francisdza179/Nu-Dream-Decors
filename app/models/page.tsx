@@ -21,11 +21,19 @@ export const metadata: Metadata = {
   title: "Car Brands & Models",
   description:
     "Browse popular car brands in India and explore model-specific accessories, upgrades, and styling options at Nu Dream Decors, Chennai.",
+  alternates: {
+    canonical: "/models",
+  },
   openGraph: {
     title: "Car Brands & Models | Nu Dream Decors",
     description:
       "Explore popular car brands and models. Find genuine accessories and upgrades for your car at Nu Dream Decors, Chennai.",
-    images: ["/og-image.jpg"],
+    images: [
+      {
+        url: "/og-image.jpg",
+        alt: "Nu Dream Decors car accessories studio in Chennai",
+      },
+    ],
   },
 };
 

@@ -9,11 +9,19 @@ export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
     "How Nu Dream Decors collects, uses, and protects information from inquiries, bookings, and website visits at our Chennai car accessories studio.",
+  alternates: {
+    canonical: "/privacy-policy",
+  },
   openGraph: {
     title: "Privacy Policy | Nu Dream Decors",
     description:
       "Learn how we handle inquiry, booking, and website data at our Chennai car enhancement studio.",
-    images: ["/og-image.jpg"],
+    images: [
+      {
+        url: "/og-image.jpg",
+        alt: "Nu Dream Decors car accessories studio in Chennai",
+      },
+    ],
   },
 };
 

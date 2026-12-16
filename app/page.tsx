@@ -20,14 +20,21 @@ import { CtaStrip } from "@/components/blocks/cta-strip";
 import { FaqSection } from "@/components/blocks/faq-section";
 
 export const metadata: Metadata = {
-  title: "Premium Car Accessories & Upgrades in Chennai",
+  title: { absolute: "Premium Car Accessories & Upgrades in Chennai" },
   description:
     "Nu Dream Decors offers premium car accessories, LED lighting, audio systems, seat covers, sun films, and professional installation in Chennai. Genuine products, warranty backed.",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Nu Dream Decors | Premium Car Accessories & Upgrades",
     description:
       "Genuine car accessories and expert installation in Chennai. LED lighting, audio, seat covers, sun films, and styling.",
-    images: ["/og-image.jpg"],
+    images: [
+      {
+        url: "/og-image.jpg",
+        alt: "Nu Dream Decors car accessories studio in Chennai",
+      },
+    ],
   },
 };
 

@@ -49,9 +49,23 @@ export async function generateMetadata({
   }
 
   return {
-    title: `${brand.name} Models`,
+    title: { absolute: `${brand.name} Models | Nu Dream Decors` },
     description: `Explore popular ${brand.name} car models and discover genuine accessories, upgrades, and styling options at Nu Dream Decors, Chennai.`,
+    alternates: {
+      canonical: `/models/${brand.slug}`,
+    },
     openGraph: {
+      title: `${brand.name} Models | Nu Dream Decors`,
+      description: `Genuine accessories and upgrades for ${brand.name} cars in Chennai.`,
+      images: [
+        {
+          url: "/og-image.jpg",
+          alt: "Nu Dream Decors car accessories studio in Chennai",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
       title: `${brand.name} Models | Nu Dream Decors`,
       description: `Genuine accessories and upgrades for ${brand.name} cars in Chennai.`,
       images: ["/og-image.jpg"],

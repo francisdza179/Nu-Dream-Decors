@@ -9,11 +9,19 @@ export const metadata: Metadata = {
   title: "Terms of Service",
   description:
     "Terms governing bookings, installations, pricing, warranties, and use of Nu Dream Decors' car accessories and automotive enhancement services in Chennai.",
+  alternates: {
+    canonical: "/terms-of-service",
+  },
   openGraph: {
     title: "Terms of Service | Nu Dream Decors",
     description:
       "Read the terms for bookings, installations, warranties, and services at our Chennai car accessories studio.",
-    images: ["/og-image.jpg"],
+    images: [
+      {
+        url: "/og-image.jpg",
+        alt: "Nu Dream Decors car accessories studio in Chennai",
+      },
+    ],
   },
 };
 

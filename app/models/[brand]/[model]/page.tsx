@@ -133,15 +133,28 @@ export async function generateMetadata({
     return { title: "Model Not Found" };
   }
 
+  const ogDescription = `Genuine accessories and upgrades for the ${brand.name} ${model.name} in Chennai.`;
+  const ogImage = model.image ?? "/og-image.jpg";
+
   return {
-    title: `${brand.name} ${model.name}`,
+    title: { absolute: `${brand.name} ${model.name} Accessories & Upgrades | Nu Dream Decors` },
     description: `Explore genuine accessories, upgrades, and styling options for the ${brand.name} ${model.name} at Nu Dream Decors, Chennai.`,
+    alternates: {
+      canonical: `/models/${brand.slug}/${model.slug}`,
+    },
     openGraph: {
-      title: `${brand.name} ${model.name} | Nu Dream Decors`,
-      description: `Genuine accessories and upgrades for the ${brand.name} ${model.name} in Chennai.`,
+      title: `${brand.name} ${model.name} Accessories & Upgrades | Nu Dream Decors`,
+      description: ogDescription,
+      url: `/models/${brand.slug}/${model.slug}`,
       // Prefer the model's own photo as the social card, fall back to the
       // generic brand image when no photography is bound.
-      images: [model.image ?? "/og-image.jpg"],
+      images: [{ url: ogImage, alt: `${brand.name} ${model.name}` }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${brand.name} ${model.name} Accessories & Upgrades | Nu Dream Decors`,
+      description: ogDescription,
+      images: [ogImage],
     },
   };
 }
