@@ -1,0 +1,427 @@
+@import "tailwindcss";
+
+:root {
+  --font-inter: "Inter";
+  --font-oswald: "Oswald";
+  --font-teko: "Teko";
+  --font-anton: var(--font-oswald);
+}
+
+/* =========================================================
+   Nu Dream Decors — Clean Light Design System
+   Tailwind CSS v4 | CSS-first configuration
+   ========================================================= */
+
+@theme {
+  /* ------------------------------------------------------
+     60-30-10 Color System — Light Theme
+     ------------------------------------------------------ */
+  --color-graphite: #ffffff;
+  --color-graphite-light: #f8f9fa;
+  --color-graphite-soft: #f1f3f5;
+  --color-graphite-raised: #e9ecef;
+
+  --color-metallic: #4a4a4a;
+  --color-metallic-dim: #6c757d;
+  --color-metallic-dark: #495057;
+  --color-chrome: #212529;
+
+  /* Brand accent — vivid steel cobalt */
+--color-electric-blue: #2e6da8;
+  /* Deeper cobalt for hover states */
+  --color-electric-blue-bright: #255c90;
+  --color-electric-blue-dim: rgba(46, 109, 168, 0.08);
+  --color-electric-blue-glow: rgba(46, 109, 168, 0.12);
+  /* Bright tint for accent text placed over dark imagery */
+  --color-electric-blue-light: #8fc2f0;
+
+  --color-warm-white: #1a1a1a;
+  --color-off-white: #343a40;
+
+  /* ------------------------------------------------------
+     Typography
+     ------------------------------------------------------ */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-oswald: "Oswald", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-oswald), ui-sans-serif, system-ui, sans-serif;
+  --font-accent: var(--font-sans);
+  --font-hero: var(--font-oswald), ui-sans-serif, system-ui, sans-serif;
+
+  /* ------------------------------------------------------
+     Spacing — Automotive Precision Grid
+     ------------------------------------------------------ */
+  --spacing-18: 4.5rem;
+  --spacing-22: 5.5rem;
+  --spacing-30: 7.5rem;
+
+  /* ------------------------------------------------------
+     Radius — Premium but not playful
+     ------------------------------------------------------ */
+  --radius-premium: 4px;
+
+  /* ------------------------------------------------------
+     Shadows — Clean and subtle
+     ------------------------------------------------------ */
+  --shadow-showroom: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-blue-glow: 0 4px 16px rgba(46, 109, 168, 0.12);
+  --shadow-blue-soft: 0 2px 8px rgba(46, 109, 168, 0.08);
+
+  /* ------------------------------------------------------
+     Animations
+     ------------------------------------------------------ */
+  --animate-fade-in: fade-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-slide-up: slide-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-glow-pulse: glow-pulse 2.4s ease-in-out infinite;
+  --animate-shimmer: shimmer 2.5s infinite linear;
+}
+
+/* =========================================================
+   Keyframes
+   ========================================================= */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glow-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 8px rgba(46, 109, 168, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(46, 109, 168, 0.2);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+
+
+@keyframes hero-crossfade {
+  0% {
+    opacity: 0;
+  }
+  2% {
+    opacity: 1;
+  }
+  10% {
+    opacity: 1;
+  }
+  12% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+
+/* =========================================================
+   Base Styles
+   ========================================================= */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-graphite);
+  color: var(--color-warm-white);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Editorial heading treatment: Oswald for H1-H6, Inter for body copy */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-oswald), ui-sans-serif, system-ui, sans-serif !important;
+}
+
+h1,
+h2 {
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  text-transform: none;
+  letter-spacing: normal;
+  line-height: 1.2;
+}
+
+p {
+  font-family: var(--font-sans);
+}
+
+/* Selection highlight — brand cobalt */
+::selection {
+  background-color: rgba(46, 109, 168, 0.35);
+  color: var(--color-warm-white);
+}
+
+/* Focus ring — brand cobalt */
+:focus-visible {
+  outline: 2px solid var(--color-electric-blue);
+  outline-offset: 2px;
+}
+
+/* =========================================================
+   Custom Utilities — Clean Light Theme Effects
+   ========================================================= */
+
+/* Metallic gradient text — dark on light backgrounds */
+@utility text-chrome {
+  background: linear-gradient(
+    180deg,
+    #212529 0%,
+    #343a40 35%,
+    #495057 50%,
+    #6c757d 65%,
+    #212529 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Brushed aluminum texture — light */
+@utility bg-brushed-metal {
+  background-color: var(--color-graphite-soft);
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 1px,
+    rgba(0, 0, 0, 0.02) 1px,
+    rgba(0, 0, 0, 0.02) 3px,
+    transparent 3px,
+    transparent 5px
+  );
+}
+
+/* Clean white card surface */
+@utility card-matte {
+  background-color: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: var(--radius-premium);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* Subtle gray stroke for frames */
+@utility border-silver {
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
+/* LED-inspired underline */
+@utility led-underline {
+  position: relative;
+  display: inline-block;
+
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 56px;
+    height: 2px;
+    background: var(--color-electric-blue);
+  }
+}
+
+/* Reflection strip behind hero text — subtle dark */
+@utility reflection-strip {
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 52%;
+    left: -12%;
+    width: 124%;
+    height: 36%;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(0, 0, 0, 0.03) 30%,
+      rgba(0, 0, 0, 0.06) 50%,
+      rgba(0, 0, 0, 0.03) 70%,
+      transparent 100%
+    );
+    transform: translateY(-50%) skewX(-18deg);
+    pointer-events: none;
+    z-index: -1;
+  }
+}
+
+/* Subtle noise overlay — dark noise for light backgrounds */
+@utility bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+}
+
+/* Metallic transition timing */
+@utility transition-metallic {
+  transition-property: color, background-color, border-color, box-shadow,
+    transform, opacity;
+  transition-duration: 350ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hover accent glow for CTAs and cards */
+@utility hover-blue-glow {
+  transition: box-shadow 0.35s ease, border-color 0.35s ease, transform 0.35s ease;
+
+  &:hover {
+    border-color: var(--color-electric-blue);
+    box-shadow: 0 4px 16px rgba(46, 109, 168, 0.12);
+  }
+}
+
+/* Slight scale on hover */
+@utility hover-lift {
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.35s ease;
+
+  &:hover {
+    transform: translateY(-4px) scale(1.01);
+  }
+}
+
+/* Liquid shimmer sweep for buttons */
+@utility btn-liquid {
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      110deg,
+      transparent 30%,
+      rgba(255, 255, 255, 0.18) 45%,
+      rgba(255, 255, 255, 0.3) 50%,
+      rgba(255, 255, 255, 0.18) 55%,
+      transparent 70%
+    );
+    background-size: 200% 100%;
+    transform: translateX(-100%);
+    transition: transform 0s;
+  }
+
+  &:hover::before {
+    transform: translateX(100%);
+    transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+/* Shifting border animation */
+@utility border-shift {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(
+      120deg,
+      rgba(0, 0, 0, 0.12),
+      rgba(46, 109, 168, 0.4),
+      rgba(0, 0, 0, 0.12)
+    );
+    background-size: 200% 200%;
+    -webkit-mask: linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    animation: shimmer 3s linear infinite;
+  }
+
+  &:hover::after {
+    opacity: 1;
+  }
+}
+
+/* Accent numeric font utility */
+@utility font-numeric {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hero slideshow crossfade animation */
+@utility animate-hero-crossfade {
+  animation-name: hero-crossfade;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  opacity: 0;
+}
+
+
+
+/* Container max-widths aligned to editorial rhythm */
+@utility container-editorial {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 768px) {
+  .container-editorial {
+    padding-inline: 2rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container-editorial {
+    padding-inline: 3rem;
+  }
+}
+
+/* =========================================================
+   Brand Marquee
+   ========================================================= */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
