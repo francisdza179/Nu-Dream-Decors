@@ -54,7 +54,7 @@ export function WhatWeDoSection() {
           </h2>
           <p className="mt-5 max-w-2xl font-sans text-base font-normal leading-relaxed text-[#6c757d]">
             From quilted Nappa to 7D mats and XENOS tech — every fitment is
-            laser-measured, hand-finished, and installed at Mogappair.
+            laser-measured, hand-finished, and installed at Anna Nagar West Extension.
           </p>
         </div>
 

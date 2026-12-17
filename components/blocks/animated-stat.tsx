@@ -17,7 +17,7 @@ export function AnimatedStat({ value, label }: AnimatedStatProps) {
   const target = match ? parseInt(match[1], 10) : 0;
   const suffix = match ? match[2] : "";
 
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(target);
   const elementRef = useRef<HTMLSpanElement>(null);
   const hasAnimated = useRef(false);
 

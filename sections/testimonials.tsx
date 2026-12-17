@@ -12,7 +12,7 @@ const testimonials = [
     author: "Akhil Raj Jayachandran",
   },
   {
-    quote: "Nu Dream Decors delivers beautiful and premium car jewel decorations. The craftsmanship, quality, and attention to detail are impressive. The team is friendly and professional, making the entire experience smooth and satisfying. Highly recommended! If you want, I can also write a more premium review (sounds like a luxury client review) which usually helps the business attract high-end customers.",
+    quote: "Nu Dream Decors delivers beautiful and premium car jewel decorations. The craftsmanship, quality, and attention to detail are impressive. The team is friendly and professional, making the entire experience smooth and satisfying. Highly recommended!",
     author: "Gopinath Hari",
   },
   {
@@ -58,7 +58,7 @@ export function TestimonialsSection() {
           <span className="text-metallic/30">•</span>
           <span>Open on Google Maps</span>
           <span className="text-metallic/30">•</span>
-          <span>Mogappair, Chennai</span>
+          <span>Anna Nagar West Extension, Chennai</span>
         </div>
       </div>
 

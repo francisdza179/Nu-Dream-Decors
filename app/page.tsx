@@ -139,7 +139,7 @@ export default function HomePage() {
             {
               question: "Can I see samples or touch the materials before finalizing an upgrade?",
               answer:
-                "Yes! We encourage you to visit our Mogappair studio where we have physical swatches, material samples, and demo setups so you can feel the quality and see how the finished upgrade looks before making a decision.",
+                "Yes! We encourage you to visit our Anna Nagar West Extension studio where we have physical swatches, material samples, and demo setups so you can feel the quality and see how the finished upgrade looks before making a decision.",
             },
             {
               question: "Can I leave my car safely at your workshop overnight during major upgrades?",
@@ -159,7 +159,7 @@ export default function HomePage() {
             {
               question: "What should I do if I notice an issue or loose fitting after my installation?",
               answer:
-                "All our installations are backed by our workmanship guarantee. If you notice any rattles, loose fittings, or electronic glitches post-installation, just drop by our Mogappair studio and our technicians will inspect and fix it promptly.",
+                "All our installations are backed by our workmanship guarantee. If you notice any rattles, loose fittings, or electronic glitches post-installation, just drop by our Anna Nagar West Extension studio and our technicians will inspect and fix it promptly.",
             },
           ]}
         />

@@ -255,7 +255,7 @@ export function Navigation() {
                 <span aria-hidden="true">|</span>
                 <span>10:00 AM – 9:00 PM</span>
                 <span aria-hidden="true">|</span>
-                <span>Sundays until 3:00 PM</span>
+                <span>Sundays until 3:30 PM</span>
               </div>
             </div>
           </div>
